@@ -2,13 +2,38 @@
 <html>
 <head>
     <meta charset="utf-8" />
-    <title></title>
+    <title>Spellcast</title>
+    <style>
+        .row {
+            display:flex;
+            align-items:center;
+            gap:8px;
+            font-family:sans-serif;
+        }
+
+        .checkmark::after {
+            content:"";
+        }
+
+        .checkmark.show::after {
+            content: "✔";
+            color: green;
+        }
+    </style>
 </head>
+
 <body>
     <div class="row">
         <label for="word">Word:</label>
         <input type="text"/>
-        <input type="checkbox"/>
+        <span class="checkmark" id="checkmark"></span>
+        <button id="check">Put Checkmark</button>
     </div>
+
+    <script>
+        const button = document.getElementById('check');
+        const mark = document.getElementById('checkmark');
+        button.addEventListener('click', () => { mark.classList.add('show'); });
+    </script>
 </body>
 </html>
