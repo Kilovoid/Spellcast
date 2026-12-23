@@ -3,31 +3,18 @@
 <head>
     <meta charset="utf-8" />
     <title>Spellcast</title>
-    <style>
-        .row {
-            display:flex;
-            align-items:center;
-            gap:8px;
-            font-family:sans-serif;
-        }
-
-        .checkmark::after {
-            content:"";
-        }
-
-        .checkmark.show::after {
-            content: "✔";
-            color: green;
-        }
-    </style>
+    <link rel="stylesheet" href="/css/site.css" />
 </head>
 
 <body>
-    <div class="row">
-        <input type = "file" id = "fileInput" accept=".txt" />
-        <div id = "wordRows"></div>
+    <div class="container">
+        <div class ="filechoose">
+            <input type = "file" id = "fileInput" accept=".txt" />
+        </div>
+        <div class = "words">
+            <div id = "wordRows"></div>
             <script type="module" src="/js/readwords.js"></script>
+        </div>
     </div>
-
 </body>
 </html>
